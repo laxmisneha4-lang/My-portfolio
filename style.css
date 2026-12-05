@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -7,12 +6,12 @@
 }
 body {
     font-family: Arial, sans-serif;
-    background-color: #965971;
-    color: #333;
-    line-height: 1.6;
+    background-color: #F6F7F2;
+    color: #263B36;
+    line-height: 1.7;
 }
 header {
-    background-color: #eeeaeb;
+    background-color: #315C55;
     padding: 18px 5%;
     position: sticky;
     top: 0;
@@ -25,7 +24,7 @@ nav {
     flex-wrap: wrap;
 }
 nav h2 {
-    color: rgb(12, 12, 12);
+    color: #FFFFFF;
     font-size: 25px;
 }
 nav ul {
@@ -35,13 +34,13 @@ nav ul {
     flex-wrap: wrap;
 }
 nav ul li a {
-    color: rgb(18, 6, 12);
+    color: #FFFFFF;
     text-decoration: none;
     font-size: 14px;
     transition: 0.3s;
 }
 nav ul li a:hover {
-    color: #c5bcbe;
+    color: #DCE8DF;
 }
 section {
     padding: 65px 10%;
@@ -49,12 +48,12 @@ section {
 }
 section h2 {
     font-size: 30px;
-    color: #2f0208;
+    color: #315C55;
     margin-bottom: 25px;
 }
 #home {
-    background: linear-gradient(135deg, #faf4f8, #ddcccc);
-    color: rgb(0, 0, 0);
+    background: linear-gradient(135deg, #DCE8DF, #E9E5F0);
+    color: #263B36;
     padding: 110px 10%;
     min-height: 400px;
     display: flex;
@@ -62,13 +61,16 @@ section h2 {
     justify-content: center;
     align-items: center;
 }
+
 #home h1 {
     font-size: 42px;
     margin-bottom: 10px;
+    color: #263B36;
 }
 #home h3 {
     font-size: 23px;
     margin-bottom: 15px;
+    color: #315C55;
 }
 #home p {
     max-width: 650px;
@@ -76,8 +78,8 @@ section h2 {
 }
 .btn {
     display: inline-block;
-    background-color: #4e74da;
-    color: rgb(232, 224, 228);
+    background-color: #315C55;
+    color: #FFFFFF;
     padding: 11px 24px;
     text-decoration: none;
     border-radius: 6px;
@@ -85,11 +87,11 @@ section h2 {
     transition: 0.3s;
 }
 .btn:hover {
-    background-color: #030206;
+    background-color: #263B36;
     transform: translateY(-3px);
 }
 #about {
-    background-color: rgb(218, 212, 217);
+    background-color: #FFFFFF;
 }
 #about p {
     max-width: 850px;
@@ -97,36 +99,37 @@ section h2 {
     text-align: justify;
 }
 #education {
-    background-color: #d2cdd0;
+    background-color: #EAF0EA;
 }
 .card {
-    background-color: rgb(241, 227, 237);
+    background-color: #FFFFFF;
     padding: 25px;
     margin: 20px auto;
     max-width: 850px;
     border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    border: 1px solid #DCE8DF;
+    box-shadow: 0 4px 15px rgba(38, 59, 54, 0.08);
     transition: 0.3s;
 }
 .card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 8px 20px rgba(38, 59, 54, 0.14);
 }
 .card h3 {
-    color: #2834d9;
+    color: #315C55;
     margin-bottom: 12px;
 }
 #skills {
-    background-color: rgb(218, 215, 215);
+    background-color: #F6F7F2;
 }
 #projects {
-    background-color: #e2e1e1;
+    background-color: #E9E5F0;
 }
 #projects .card {
     text-align: left;
 }
 #certifications {
-    background-color: rgb(218, 217, 217);
+    background-color: #FFFFFF;
 }
 .certificate {
     text-align: center;
@@ -138,20 +141,29 @@ section h2 {
     height: auto;
     margin: 20px auto;
     border-radius: 8px;
-    border: 1px solid #ddd;
+    border: 1px solid #DCE8DF;
 }
 #achievements {
-    background-color: #e7e2e6;
+    background-color: #EAF0EA;
 }
 #contact {
-    background-color: rgb(251, 251, 251);
+    background-color: #F6F7F2;
 }
 #contact p {
     margin: 10px 0;
 }
 #contact a {
-    color: #6d28d9;
+    color: #315C55;
     text-decoration: none;
+}
+#contact a:hover {
+    text-decoration: underline;
+}
+footer {
+    background-color: #315C55;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
 }
 @media screen and (max-width: 768px) {
     nav {
@@ -175,3 +187,68 @@ section h2 {
         font-size: 25px;
     }
 }
+#education {
+    background-color: #EAF0EA;
+}
+#achievements {
+    background-color: #E9E5F0;
+}
+#contact {
+    background-color: #F6F7F2;
+}
+#education h2,
+#achievements h2,
+#contact h2 {
+    color: #315C55;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+#education .card,
+#achievements .card,
+#contact .card {
+    background-color: #FFFFFF;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 850px;
+    border-radius: 12px;
+    border: 1px solid #DCE8DF;
+    box-shadow: 0 4px 15px rgba(38, 59, 54, 0.08);
+    transition: 0.3s;
+}
+#education .card:hover,
+#achievements .card:hover,
+#contact .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(38, 59, 54, 0.14);
+}
+#education .card h3,
+#achievements .card h3,
+#contact .card h3 {
+    color: #315C55;
+    margin-bottom: 12px;
+}
+#contact p {
+    color: #263B36;
+    margin: 10px 0;
+}
+#contact a {
+    color: #315C55;
+    text-decoration: none;
+}
+#contact a:hover {
+    text-decoration: underline;
+}
+@media screen and (max-width: 768px) {
+    #education,
+    #achievements,
+    #contact {
+        padding: 45px 6%;
+    }
+
+    #education h2,
+    #achievements h2,
+    #contact h2 {
+        font-size: 25px;
+    }
+}
+
