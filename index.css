@@ -1,0 +1,177 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #965971;
+    color: #333;
+    line-height: 1.6;
+}
+header {
+    background-color: #eeeaeb;
+    padding: 18px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+nav h2 {
+    color: rgb(12, 12, 12);
+    font-size: 25px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+nav ul li a {
+    color: rgb(18, 6, 12);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+nav ul li a:hover {
+    color: #c5bcbe;
+}
+section {
+    padding: 65px 10%;
+    text-align: center;
+}
+section h2 {
+    font-size: 30px;
+    color: #2f0208;
+    margin-bottom: 25px;
+}
+#home {
+    background: linear-gradient(135deg, #faf4f8, #ddcccc);
+    color: rgb(0, 0, 0);
+    padding: 110px 10%;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#home h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+#home h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+#home p {
+    max-width: 650px;
+    margin-bottom: 25px;
+}
+.btn {
+    display: inline-block;
+    background-color: #4e74da;
+    color: rgb(232, 224, 228);
+    padding: 11px 24px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+.btn:hover {
+    background-color: #030206;
+    transform: translateY(-3px);
+}
+#about {
+    background-color: rgb(218, 212, 217);
+}
+#about p {
+    max-width: 850px;
+    margin: auto;
+    text-align: justify;
+}
+#education {
+    background-color: #d2cdd0;
+}
+.card {
+    background-color: rgb(241, 227, 237);
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 850px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+.card h3 {
+    color: #2834d9;
+    margin-bottom: 12px;
+}
+#skills {
+    background-color: rgb(218, 215, 215);
+}
+#projects {
+    background-color: #e2e1e1;
+}
+#projects .card {
+    text-align: left;
+}
+#certifications {
+    background-color: rgb(218, 217, 217);
+}
+.certificate {
+    text-align: center;
+}
+.certificate img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+#achievements {
+    background-color: #e7e2e6;
+}
+#contact {
+    background-color: rgb(251, 251, 251);
+}
+#contact p {
+    margin: 10px 0;
+}
+#contact a {
+    color: #6d28d9;
+    text-decoration: none;
+}
+@media screen and (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
+    section {
+        padding: 45px 6%;
+    }
+    #home h1 {
+        font-size: 30px;
+    }
+    #home h3 {
+        font-size: 19px;
+    }
+    section h2 {
+        font-size: 25px;
+    }
+}
