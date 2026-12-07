@@ -250,6 +250,7 @@ footer {
     #contact h2 {
         font-size: 25px;
     }
+} 
 .profile-photo {
     width: 180px;
     height: 180px;
@@ -276,5 +277,4 @@ footer {
 .linkedin-btn:hover {
     background-color: #263B36;
     transform: translateY(-3px);
-}
 }
