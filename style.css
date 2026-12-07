@@ -269,7 +269,7 @@ footer {
     color: white;
     text-decoration: none;
     border-radius: 10px;
-    font-weight: none;
+    font-weight: auto;
     transition: 0.3s;
 }
 .resume-btn:hover,
