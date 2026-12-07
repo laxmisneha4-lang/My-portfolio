@@ -251,4 +251,32 @@ footer {
         font-size: 25px;
     }
 }
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    margin: 20px auto;
+    display: block;
+}
+.resume-btn,
+.linkedin-btn {
+    display: inline-block;
+    padding: 13px 25px;
+    margin: 12px;
+    background-color: #315C55;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.resume-btn:hover,
+.linkedin-btn:hover {
+    background-color: #263B36;
+    transform: translateY(-3px);
+}
+
 
